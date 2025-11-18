@@ -1,0 +1,9 @@
+# 四元数可视化工具依赖
+# Quaternion Visualization Tools Dependencies
+
+# 核心依赖
+numpy>=1.19.0
+matplotlib>=3.3.0
+
+# 可选依赖 (如果要处理自己的图像)
+# Pillow>=8.0.0
